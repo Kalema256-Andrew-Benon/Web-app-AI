@@ -1,0 +1,13 @@
+filename,expected_class,predicted_correct,total,accuracy
+test_poor_01.csv,Poor,7,8,0.875
+test_poor_02.csv,Poor,6,7,0.8571428571428571
+test_poor_03.csv,Poor,9,9,1.0
+test_poor_04.csv,Poor,9,9,1.0
+test_middle_class_01.csv,Middle Class,5,6,0.8333333333333334
+test_middle_class_02.csv,Middle Class,5,6,0.8333333333333334
+test_middle_class_03.csv,Middle Class,8,8,1.0
+test_middle_class_04.csv,Middle Class,7,7,1.0
+test_rich_01.csv,Rich,5,6,0.8333333333333334
+test_rich_02.csv,Rich,5,5,1.0
+test_rich_03.csv,Rich,7,8,0.875
+test_rich_04.csv,Rich,7,7,1.0

@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-03-28 19:54:24.932210",
+  "total_files": 12,
+  "files_per_class": 4,
+  "classes": [
+    "Poor",
+    "Middle Class",
+    "Rich"
+  ],
+  "web_app_features": [
+    "subreg_pov",
+    "district_pov",
+    "urban_pov",
+    "hsize",
+    "cpexp30",
+    "hhidold",
+    "batch",
+    "district_gsec",
+    "s1aq02a",
+    "cc_2018",
+    "s1aq03a",
+    "sc_2018",
+    "s1aq04a",
+    "pc_2018",
+    "response_status",
+    "year",
+    "month",
+    "day",
+    "wave",
+    "wgt",
+    "nrrexp30_per_capita",
+    "food_ratio",
+    "urban_hsize",
+    "region_welfare_std",
+    "is_top_district",
+    "cpexp30_log"
+  ],
+  "files": [
+    {
+      "filename": "test_poor_01.csv",
+      "class": "Poor",
+      "target": 0,
+      "households": 8,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_poor_01.csv"
+    },
+    {
+      "filename": "test_poor_02.csv",
+      "class": "Poor",
+      "target": 0,
+      "households": 7,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_poor_02.csv"
+    },
+    {
+      "filename": "test_poor_03.csv",
+      "class": "Poor",
+      "target": 0,
+      "households": 9,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_poor_03.csv"
+    },
+    {
+      "filename": "test_poor_04.csv",
+      "class": "Poor",
+      "target": 0,
+      "households": 9,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_poor_04.csv"
+    },
+    {
+      "filename": "test_middle_class_01.csv",
+      "class": "Middle Class",
+      "target": 1,
+      "households": 6,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_middle_class_01.csv"
+    },
+    {
+      "filename": "test_middle_class_02.csv",
+      "class": "Middle Class",
+      "target": 1,
+      "households": 6,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_middle_class_02.csv"
+    },
+    {
+      "filename": "test_middle_class_03.csv",
+      "class": "Middle Class",
+      "target": 1,
+      "households": 8,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_middle_class_03.csv"
+    },
+    {
+      "filename": "test_middle_class_04.csv",
+      "class": "Middle Class",
+      "target": 1,
+      "households": 7,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_middle_class_04.csv"
+    },
+    {
+      "filename": "test_rich_01.csv",
+      "class": "Rich",
+      "target": 2,
+      "households": 6,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_rich_01.csv"
+    },
+    {
+      "filename": "test_rich_02.csv",
+      "class": "Rich",
+      "target": 2,
+      "households": 5,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_rich_02.csv"
+    },
+    {
+      "filename": "test_rich_03.csv",
+      "class": "Rich",
+      "target": 2,
+      "households": 8,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_rich_03.csv"
+    },
+    {
+      "filename": "test_rich_04.csv",
+      "class": "Rich",
+      "target": 2,
+      "households": 7,
+      "filepath": "/content/drive/MyDrive/poverty/outputs/test_files/test_rich_04.csv"
+    }
+  ],
+  "verification_summary": [
+    {
+      "filename": "test_poor_01.csv",
+      "expected_class": "Poor",
+      "predicted_correct": 7,
+      "total": 8,
+      "accuracy": 0.875
+    },
+    {
+      "filename": "test_poor_02.csv",
+      "expected_class": "Poor",
+      "predicted_correct": 6,
+      "total": 7,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "filename": "test_poor_03.csv",
+      "expected_class": "Poor",
+      "predicted_correct": 9,
+      "total": 9,
+      "accuracy": 1.0
+    },
+    {
+      "filename": "test_poor_04.csv",
+      "expected_class": "Poor",
+      "predicted_correct": 9,
+      "total": 9,
+      "accuracy": 1.0
+    },
+    {
+      "filename": "test_middle_class_01.csv",
+      "expected_class": "Middle Class",
+      "predicted_correct": 5,
+      "total": 6,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "filename": "test_middle_class_02.csv",
+      "expected_class": "Middle Class",
+      "predicted_correct": 5,
+      "total": 6,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "filename": "test_middle_class_03.csv",
+      "expected_class": "Middle Class",
+      "predicted_correct": 8,
+      "total": 8,
+      "accuracy": 1.0
+    },
+    {
+      "filename": "test_middle_class_04.csv",
+      "expected_class": "Middle Class",
+      "predicted_correct": 7,
+      "total": 7,
+      "accuracy": 1.0
+    },
+    {
+      "filename": "test_rich_01.csv",
+      "expected_class": "Rich",
+      "predicted_correct": 5,
+      "total": 6,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "filename": "test_rich_02.csv",
+      "expected_class": "Rich",
+      "predicted_correct": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    {
+      "filename": "test_rich_03.csv",
+      "expected_class": "Rich",
+      "predicted_correct": 7,
+      "total": 8,
+      "accuracy": 0.875
+    },
+    {
+      "filename": "test_rich_04.csv",
+      "expected_class": "Rich",
+      "predicted_correct": 7,
+      "total": 7,
+      "accuracy": 1.0
+    }
+  ]
+}

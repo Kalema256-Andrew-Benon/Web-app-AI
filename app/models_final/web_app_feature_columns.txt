@@ -1,0 +1,7 @@
+cpexp30
+hsize
+food_ratio
+urban_pov
+district_pov
+nrrexp30_per_capita
+subreg_pov
